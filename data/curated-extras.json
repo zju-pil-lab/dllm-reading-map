@@ -645,5 +645,22 @@
     "whyReadZh": "在潜在推理状态上学习能量函数，以能量梯度驱动递归更新、梯度范数决定停止、能量值筛选候选解，并通过状态空间探索训练覆盖多种有效解。适合作为研究 dLLM 潜空间迭代精炼、自适应计算与候选选择的背景阅读。实验聚焦数独、迷宫、N 皇后和图着色，向语言建模与更大规模推理任务的迁移仍是开放问题。",
     "sourceCollections": ["curated-2026", "arxiv-primary"],
     "lastVerified": "2026-11-18"
+  },
+  {
+    "id": "arxiv:2608.02827",
+    "title": "Emergence of Biased Consensus in Multi-Agent LLM Debates",
+    "authors": ["Maya Okawa"],
+    "year": 2026,
+    "published": "2026-08-03",
+    "venue": "ICML 2026",
+    "url": "https://arxiv.org/abs/2608.02827",
+    "codeUrl": "https://github.com/phys-ai/llm-biased-consensus",
+    "category": "agents",
+    "tags": ["multi-agent debate 多智能体辩论", "biased consensus 偏差共识", "statistical physics 统计物理", "spin models 自旋模型", "finite-size crossover 有限规模转变", "agent heterogeneity 智能体异质性", "sampling temperature", "LLM-as-a-judge"],
+    "tier": "context",
+    "essentialOrder": null,
+    "whyReadZh": "借助自旋模型分析多智能体辩论中的偏差放大，联系从众作用、初始偏差、采样噪声与智能体异质性；理论预测的相变在有限智能体实验中表现为平滑转变。可作为 dLLM 智能体协作与评测的背景阅读，为共识形成、噪声调控和多样性实验提供思路。论文验证对象是一般 LLM，其结论在扩散语言模型中的适用性仍需检验。",
+    "sourceCollections": ["curated-2026", "arxiv-primary"],
+    "lastVerified": "2026-11-21"
   }
 ]

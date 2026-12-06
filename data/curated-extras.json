@@ -647,6 +647,23 @@
     "lastVerified": "2026-11-18"
   },
   {
+    "id": "arxiv:2608.02827",
+    "title": "Emergence of Biased Consensus in Multi-Agent LLM Debates",
+    "authors": ["Maya Okawa"],
+    "year": 2026,
+    "published": "2026-08-03",
+    "venue": "ICML 2026",
+    "url": "https://arxiv.org/abs/2608.02827",
+    "codeUrl": "https://github.com/phys-ai/llm-biased-consensus",
+    "category": "agents",
+    "tags": ["multi-agent debate 多智能体辩论", "biased consensus 偏差共识", "statistical physics 统计物理", "spin models 自旋模型", "finite-size crossover 有限规模转变", "agent heterogeneity 智能体异质性", "sampling temperature", "LLM-as-a-judge"],
+    "tier": "context",
+    "essentialOrder": null,
+    "whyReadZh": "借助自旋模型分析多智能体辩论中的偏差放大，联系从众作用、初始偏差、采样噪声与智能体异质性；理论预测的相变在有限智能体实验中表现为平滑转变。可作为 dLLM 智能体协作与评测的背景阅读，为共识形成、噪声调控和多样性实验提供思路。论文验证对象是一般 LLM，其结论在扩散语言模型中的适用性仍需检验。",
+    "sourceCollections": ["curated-2026", "arxiv-primary"],
+    "lastVerified": "2026-11-21"
+  },
+  {
     "id": "arxiv:2508.13021",
     "title": "Empirical Analysis of Decoding Biases in Masked Diffusion Models",
     "authors": ["Pengcheng Huang", "Tianming Liu", "Zhenghao Liu", "Yukun Yan", "Shuo Wang", "Tong Xiao", "Zulong Chen", "Maosong Sun"],

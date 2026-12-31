@@ -678,5 +678,23 @@
     "whyReadZh": "在掩码扩散语言模型中，先填哪个位置会怎样影响最终答案？OSE 保持 token 采样温度不变，随机扰动待填位置的优先级，再对多次生成的答案做多数投票。对照 Dream 和 LLaDA 的实验，可以理解解掩码顺序如何影响答案多样性，以及这种多样性为何能减少 GRPO 训练中整组奖励相同的情况。",
     "sourceCollections": ["curated-2026", "arxiv-primary"],
     "lastVerified": "2026-12-28"
+  },
+  {
+    "id": "arxiv:2612.17346",
+    "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+    "authors": ["Hongyang Du", "Yunfei Xie", "Cheng Wan", "Xiaoyan Cong", "Shihang Gui", "Shitian Zhao", "Vitor Guizilini", "Chen Wei", "Junjie Ye", "Yue Wang"],
+    "year": 2026,
+    "published": "2026-12-10",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2612.17346",
+    "codeUrl": "https://github.com/Hongyang-Du/code_as_pixels",
+    "projectUrl": "https://hongyang-du.github.io/code_as_pixels/",
+    "category": "multimodal",
+    "tags": ["image diffusion 图像扩散", "coding agent 编程智能体", "pixel-space editing 像素编辑", "training-free 免训练", "test-time scaling"],
+    "tier": "context",
+    "essentialOrder": null,
+    "whyReadZh": "画面里多了一只羊，能否只改这一处？Code as Pixels 在去噪中途解码出当前的图像估计，让编程智能体用 Python 直接修改像素，再将图像编码回潜空间，只对改动区域继续去噪。可与 Brian Chao 的《How Much Should an LLM Draw?》对照阅读，比较先用代码起稿和在生成途中纠错，分别适合解决哪些布局、计数与细节问题。",
+    "sourceCollections": ["curated-2026", "arxiv-primary"],
+    "lastVerified": "2026-12-31"
   }
 ]

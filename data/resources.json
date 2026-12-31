@@ -45,6 +45,21 @@
     "lastVerified": "2026-12-31"
   },
   {
+    "id": "cmu-latent-space-programming-2026",
+    "type": "blog",
+    "title": "Latent Space Programming",
+    "creators": ["Shantanu Jaiswal", "Anurag Bagchi", "Martial Hebert", "Deepak Pathak"],
+    "source": "Carnegie Mellon University · 交互式研究报告",
+    "year": 2026,
+    "url": "https://latent-space-programming.github.io/",
+    "level": "多模态拓展 · 潜空间编程",
+    "descriptionZh": "怎样让镜头跟着滑板运动员转动，同时保留他的动作？大语言模型编写程序，在生成过程中移动编码器里的背景特征，还能调整局部注意力，让灯光随转体同步变化。它会检查输出并修改程序，生成模型的权重始终保持不变。",
+    "whyUsefulZh": "建议先看第 2 节的滑板演示，再对照《Code as Pixels》。两者都让程序在生成中途介入，前者直接改潜表示，后者在解码后的图像上改像素。最后看第 7 节，放大足球场看台上的人脸，观察镜头移动时模型漏掉了哪些错误。",
+    "tags": ["Latent Space Programming", "Diffusion Transformers", "Feature Transport", "Attention Steering", "Video Editing"],
+    "featured": true,
+    "lastVerified": "2026-12-31"
+  },
+  {
     "id": "upenn-cis-6270-fall-2026",
     "type": "course",
     "title": "CIS 6270: Discrete Generative Models",

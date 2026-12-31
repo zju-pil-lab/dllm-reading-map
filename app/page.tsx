@@ -49,7 +49,7 @@ export default function Home() {
       <main id="main-content" tabIndex={-1}>
       <section className="hero" id="top">
         <div className="hero-copy">
-          <p className="eyebrow">A RESEARCH INDEX · OCTOBER 2026</p>
+          <p className="eyebrow">A RESEARCH INDEX · DECEMBER 2026</p>
           <h1>
             扩散语言模型<br />
             论文与学习资源
@@ -66,7 +66,7 @@ export default function Home() {
         <aside className="collection-summary" aria-labelledby="collection-title">
           <div className="summary-heading">
             <h2 id="collection-title">Collection summary</h2>
-            <span>Verified 2026.10.18</span>
+            <span>Updated 2026.12.31</span>
           </div>
           <dl>
             <div><dt>Curated papers</dt><dd>{papers.length}</dd></div>
@@ -238,7 +238,7 @@ export default function Home() {
         <p>Probabilistic Inference and Learning Lab</p>
         <p>
           <a href="https://github.com/zju-pil-lab/dllm-reading-map" target="_blank" rel="noreferrer">GITHUB ↗</a>
-          {' · '}LAST VERIFIED · 2026.10.18
+          {' · '}LAST UPDATED · 2026.12.31
         </p>
       </footer>
       </main>

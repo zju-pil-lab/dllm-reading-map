@@ -662,5 +662,21 @@
     "whyReadZh": "借助自旋模型分析多智能体辩论中的偏差放大，联系从众作用、初始偏差、采样噪声与智能体异质性；理论预测的相变在有限智能体实验中表现为平滑转变。可作为 dLLM 智能体协作与评测的背景阅读，为共识形成、噪声调控和多样性实验提供思路。论文验证对象是一般 LLM，其结论在扩散语言模型中的适用性仍需检验。",
     "sourceCollections": ["curated-2026", "arxiv-primary"],
     "lastVerified": "2026-11-21"
+  },
+  {
+    "id": "arxiv:2612.30508",
+    "title": "Sample the Order, Not the Token: Test-Time Scaling for Masked Diffusion Language Models",
+    "authors": ["Maryam Hashemzadeh", "Jerry Huang", "Sarath Chandar", "Marc-Alexandre Côté"],
+    "year": 2027,
+    "published": "2026-12-18",
+    "venue": "ICLR 2027",
+    "url": "https://arxiv.org/abs/2612.30508",
+    "category": "systems",
+    "tags": ["Order-Space Exploration (OSE)", "masked diffusion 掩码扩散", "unmasking order 解掩码顺序", "test-time scaling 测试时扩展", "self-consistency 自一致性", "GRPO"],
+    "tier": "frontier",
+    "essentialOrder": null,
+    "whyReadZh": "在掩码扩散语言模型中，先填哪个位置会怎样影响最终答案？OSE 保持 token 采样温度不变，随机扰动待填位置的优先级，再对多次生成的答案做多数投票。对照 Dream 和 LLaDA 的实验，可以理解解掩码顺序如何影响答案多样性，以及这种多样性为何能减少 GRPO 训练中整组奖励相同的情况。",
+    "sourceCollections": ["curated-2026", "arxiv-primary"],
+    "lastVerified": "2026-12-28"
   }
 ]

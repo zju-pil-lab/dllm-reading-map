@@ -30,6 +30,21 @@
     "lastVerified": "2026-10-12"
   },
   {
+    "id": "brian-chao-how-much-should-an-llm-draw-2026",
+    "type": "blog",
+    "title": "How Much Should an LLM Draw?",
+    "creators": ["Brian Chao"],
+    "source": "Brian Chao · Blog",
+    "year": 2026,
+    "url": "https://bchao1.github.io/blog/how-much-should-an-llm-draw/",
+    "level": "多模态拓展 · 视觉生成与计算分配",
+    "descriptionZh": "图表刻度和发丝都是细线，为什么前者适合用代码画，后者适合交给扩散模型？Brian Chao 从率失真理论出发，考察图像中的哪些信息能用几行程序精确描述，并用 100 条文生图提示测试在固定计算预算下，写代码和扩散去噪各该分到多少算力。",
+    "whyUsefulZh": "建议先看图 9 的天气卡片，再回看图 7 和图 8 的预算曲线。卡片上的日期要排对，木屋又要有真实的光影，两项要求同时出现时，代码草图与扩散渲染才显示出互补优势。读 dLLM 的测试时扩展工作时，也可以追问：多给一份算力，用在哪一步最能减少错误？",
+    "tags": ["Rate–Distortion", "Visual Code", "Image Diffusion", "Test-Time Compute", "Multimodal Generation"],
+    "featured": true,
+    "lastVerified": "2026-12-31"
+  },
+  {
     "id": "upenn-cis-6270-fall-2026",
     "type": "course",
     "title": "CIS 6270: Discrete Generative Models",
